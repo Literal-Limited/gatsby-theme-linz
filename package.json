@@ -3,5 +3,12 @@
     "workspaces": [
         "gatsby-theme-linz",
         "site"
-    ]
+    ],
+    "resolutions": {
+        "**/@tryghost/content-api/axios": "1.22.0",
+        "domutils": "4.1.0",
+        "@parcel/reporter-dev-server": "2.16.4",
+        "immutable": "3.8.4",
+        "lodash": "4.18.1"
+    }
 }

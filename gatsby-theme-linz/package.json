@@ -9,22 +9,22 @@
         "clean": "gatsby clean"
     },
     "peerDependencies": {
-        "gatsby": "^4.1.0",
-        "react": "^17.0.2",
-        "react-dom": "^17.0.2"
+        "gatsby": "^5.14.0",
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0"
     },
     "devDependencies": {
-        "gatsby": "^4.1.0",
-        "react": "^17.0.2",
-        "react-dom": "^17.0.2"
+        "gatsby": "^5.14.0",
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0"
     },
     "dependencies": {
-        "@linzjs/lui": "^11.1.6",
+        "@linzjs/lui": "^21.15.1",
         "@linzjs/style": "^3.4.0",
         "@loadable/component": "^5.15.0",
         "gatsby-plugin-image": "^2.1.0",
         "gatsby-plugin-sass": "^5.2.0",
-        "gatsby-plugin-sharp": "^4.1.0",
+        "gatsby-plugin-sharp": "^4.25.0",
         "gatsby-source-filesystem": "^4.1.0",
         "gatsby-source-ghost": "^4.2.4",
         "gatsby-transformer-sharp": "^4.1.0",
